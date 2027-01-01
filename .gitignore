@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+input/private/
+requests/*_filled*
+requests/*_personal*
+*passport*
+*паспорт*
